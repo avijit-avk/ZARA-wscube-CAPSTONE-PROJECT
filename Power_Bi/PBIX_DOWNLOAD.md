@@ -4,7 +4,7 @@ Because `Zara_Global_Retail_Analytics.pbix` exceeds GitHub's 25 MB browser uploa
 
 ## OneDrive Link
 * **File:** `Zara_Global_Retail_Analytics.pbix`
-* **Download / View:** [Paste your OneDrive share link here](PASTE_ONEDRIVE_LINK_HERE)
+* **Download / View:** [Paste your OneDrive share link here](https://1drv.ms/u/c/45302552de16fd12/IQA4wpqQbVI6RpIm0ezM3d-bAfpP0_SjV2E7A31JQ4O8rdo?e=UTWwwn)
 * **Access Note:** Confirm sharing is set to **Anyone with the link can view** before submitting or sharing.
 
 ## Included in This Folder (`power_bi/`)
