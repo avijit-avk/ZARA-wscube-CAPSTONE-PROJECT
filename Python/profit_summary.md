@@ -21,7 +21,7 @@
    - Revenue is anchored by core global markets, notably the United States and China in refund/volume share, where return lags are shorter (`2.77–2.90` days) than European markets (`5.16–6.65` days), speeding inventory recirculation.
 
 5. **High-Impact Reactivation & Assortment Controls**
-   - A `21.88%` never-bought customer pool—led by **Spain** (`42.1%` never-bought share)—and top refund-exposure sub-categories, such as Coats and Blazers, Pants and Jeans, and Suits and Blazers, offer immediate upside through targeted reactivation and sizing/QC controls.
+   - A `21.88%` never-bought customer pool-led by **Spain** (`42.1%` never-bought share)-and top refund-exposure sub-categories, such as Coats and Blazers, Pants and Jeans, and Suits and Blazers, offer immediate upside through targeted reactivation and sizing/QC controls.
 
 ---
 
