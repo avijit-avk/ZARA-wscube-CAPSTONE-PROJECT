@@ -1,4 +1,4 @@
-# Zara Global Retail Analytics — Capstone Project
+# Zara Global Retail Analytics - Capstone Project
 
 End-to-end retail analytics project covering **6.4M transaction lines** across **35 stores in 7 countries** (January 2023 – March 2025) using **MySQL**, **Power BI**, **Python**, and **Generative AI**.
 
