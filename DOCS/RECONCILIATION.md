@@ -1,6 +1,6 @@
-# Reconciliation & Governance Addendum — Zara Global Retail Analytics
+# Reconciliation & Governance Addendum - Zara Global Retail Analytics
 
-This document reconciles the locked Part 1 submission (`zara_global_retail_analytics.sql` and the 10-slide PPT deck) with verified outputs in Parts 2–4 (Power BI, Python EDA, and GenAI automation).
+This document reconciles the locked Part 1 submission (`zara_global_retail_analytics.sql` and the 10-slide PPT deck) with verified outputs in Parts 2-4 (Power BI, Python EDA, and GenAI automation).
 
 ---
 
