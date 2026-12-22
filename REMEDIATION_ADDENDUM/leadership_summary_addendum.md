@@ -1,4 +1,4 @@
-# Zara Global Retail Analytics — Leadership Summary Addendum
+# Zara Global Retail Analytics - Leadership Summary Addendum
 
 ## Executive position
 
