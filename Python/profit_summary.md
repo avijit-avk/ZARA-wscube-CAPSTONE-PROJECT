@@ -1,6 +1,6 @@
-# Zara Global Retail Analytics — 5 Strongest Profit Drivers & Hypothesis Verdicts
+# Zara Global Retail Analytics - 5 Strongest Profit Drivers & Hypothesis Verdicts
 
-**Scope:** Jan 1, 2023 – Mar 18, 2025 | 35 stores | 7 countries | ~6.4M clean transaction lines  
+**Scope:** Jan 1, 2023 - Mar 18, 2025 | 35 stores | 7 countries | ~6.4M clean transaction lines  
 **Fixed FX Rates (to USD):** USD `1.00` | EUR `1.08` | GBP `1.27` | CNY `0.14`  
 **Canonical Reconciliation Anchors:** Gross Sales `$299.20M` | Refunds `$16.70M` | Net Sales `$282.50M` | Gross Margin `61.27%` (Spec)
 
@@ -9,7 +9,7 @@
 ## 5 Strongest Profit Drivers
 
 1. **Disciplined Full-Price & Margin Anchoring (`61.27%` Spec Gross Margin)**
-   - Net sales reconcile to `$282.50M` across `4,337,270` sale invoices, with `85.8%` of refund dollars originating on full-price (`0.00` discount) items—confirming that core volume and return exposure are concentrated in standard catalog sales rather than deep markdowns alone.
+   - Net sales reconcile to `$282.50M` across `4,337,270` sale invoices, with `85.8%` of refund dollars originating on full-price (`0.00` discount) items-confirming that core volume and return exposure are concentrated in standard catalog sales rather than deep markdowns alone.
 
 2. **High-Value Repeat Customer Core (RFM Champions & Loyal Segments)**
    - Out of `1,643,306` registered customers, `1,283,707` (`78.12%`) are active buyers. **Champions** contribute `$116.87M` in net sales (`41.37%` of total net sales), while **Loyal** customers contribute `$51.24M` (`18.14%`). Together, these segments anchor a substantial share of revenue, while `frequency_invoices` and `monetary_usd` show a strong positive correlation (`r = 0.81`).
