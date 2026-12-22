@@ -1,7 +1,7 @@
-# SQL Query Appendix — Zara Global Retail Analytics (Part 1)
+# SQL Query Appendix - Zara Global Retail Analytics (Part 1)
 
 **Master SQL File (Locked Submission):** `zara_global_retail_analytics.sql`  
-**Scope:** Jan 1, 2023 – Mar 18, 2025 | 35 stores | 7 countries | 6,415,456 clean transaction lines  
+**Scope:** Jan 1, 2023 - Mar 18, 2025 | 35 stores | 7 countries | 6,415,456 clean transaction lines  
 **Fixed FX Rates:** USD = 1.00 | EUR = 1.08 | GBP = 1.27 | CNY = 0.14  
 
 ---
@@ -10,7 +10,7 @@
 * **Section 1 (`exchange_rates`):** Creates and populates the fixed FX lookup table joined on `currency`.
 * **Section 2 (`transactions_raw`):** Loads raw `transactions.csv` via `LOAD DATA LOCAL INFILE` with UTF-8 normalization and multi-format `STR_TO_DATE` parsing into `txn_datetime`.
 * **Section 3 (Indexes):** Adds indexes on `customer_id`, `product_id`, `store_id`, and `txn_datetime`.
-* **Section 4–5 (`sales_clean_tbl` & `sales_clean` view):** Deduplicates duplicate `Return` rows using `ROW_NUMBER()`, applies fixed FX conversion to create `line_total_usd`, and materializes `sales_clean_tbl` for downstream BI/Python speed.
+* **Section 4-5 (`sales_clean_tbl` & `sales_clean` view):** Deduplicates duplicate `Return` rows using `ROW_NUMBER()`, applies fixed FX conversion to create `line_total_usd`, and materializes `sales_clean_tbl` for downstream BI/Python speed.
 * **Section 6 (Dimensions):** Loads and normalizes `stores`, `employees`, `products`, `customers`, and `discounts` (resolving non-ASCII country/city/store names to English).
 * **Section 7 (DQ Checks):** Orphan foreign-key checks (`[DQ-1]`), null/missing key checks (`[DQ-2]`), and currency-level USD reconciliation (`[DQ-3]`).
 
