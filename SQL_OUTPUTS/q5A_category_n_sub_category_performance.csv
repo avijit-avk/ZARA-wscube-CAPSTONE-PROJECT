@@ -1,0 +1,27 @@
+category,sub_category,net_sales_usd,units_sold,gross_margin_pct,share_of_total_net_sales_pct
+Masculine,"Suits and Blazers",27060708.92,302694,62.35,9.58
+Feminine,"Suits and Sets",26717119.86,299872,61.44,9.46
+Masculine,"Coats and Blazers",19490007.99,318392,62.21,6.90
+Feminine,"Coats and Blazers",18940022.34,315782,60.70,6.70
+Masculine,"Pants and Jeans",18594108.37,352060,60.49,6.58
+Feminine,"Dresses and Jumpsuits",17655221.79,361432,58.78,6.25
+Feminine,"Pants and Jeans",17280635.11,298280,62.88,6.12
+Masculine,"Sweaters and Sweatshirts",13042286.08,337689,61.46,4.62
+Feminine,"Sweaters and Knitwear",13030604.67,332860,60.72,4.61
+Masculine,Sportswear,13011419.19,320084,62.82,4.61
+Feminine,Sportswear,12443505.68,315590,63.29,4.40
+Feminine,"Shirts and Blouses",11538153.10,349239,60.90,4.08
+Masculine,"T-shirts and Polos",11055457.43,351575,62.55,3.91
+Masculine,Shirts,8832550.41,361833,60.42,3.13
+Feminine,"Skirts and Shorts",8406114.38,331477,59.76,2.98
+Feminine,"T-shirts and Tops",7528417.98,311006,62.71,2.66
+Children,"Girl and Boy (1-5 years, 6-14 years)",7009063.85,203350,55.42,2.48
+Children,Coats,6033272.93,145513,55.94,2.14
+Children,Sweaters,4404234.61,134547,58.98,1.56
+Masculine,"Underwear and Pajamas",4088769.38,150105,63.33,1.45
+Feminine,"Lingerie and Pajamas",4070752.75,150444,62.52,1.44
+Children,Pajamas,2956494.63,112499,62.67,1.05
+Children,"Baby (0-12 months)",2702523.66,99359,64.60,0.96
+Feminine,Accessories,2332471.35,149969,61.98,0.83
+Masculine,Accessories,2261473.34,150276,61.51,0.80
+Children,Accessories,2019014.20,130197,62.28,0.71

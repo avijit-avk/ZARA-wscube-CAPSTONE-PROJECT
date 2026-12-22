@@ -1,0 +1,265 @@
+store_name,country,store_dense_rank,employee_id,employee_name,position,net_sales_usd,sale_invoices,basket_value_usd
+"Store Beijing",China,1,84,唐旭,"Sales Associate",1572513.61,21558,77.37
+"Store Beijing",China,2,77,孔桂香,"Sales Associate",1561247.96,21756,76.14
+"Store Beijing",China,3,81,张杰,"Sales Associate",1558600.51,21605,76.24
+"Store Beijing",China,4,85,刘宁,"Sales Associate",1549894.51,21509,76.24
+"Store Beijing",China,5,82,应小红,"Sales Associate",1546334.38,21317,76.86
+"Store Beijing",China,6,78,杨琳,"Sales Associate",1545993.12,21363,76.90
+"Store Beijing",China,7,79,黄华,"Sales Associate",1545248.07,21365,76.30
+"Store Beijing",China,8,83,林淑英,"Sales Associate",1543188.89,21519,76.07
+"Store Beijing",China,9,80,何兰英,"Sales Associate",1523682.24,21222,76.06
+"Store Chengdu",China,1,122,王建平,"Sales Associate",1086300.05,14874,77.10
+"Store Chengdu",China,2,115,梁秀云,"Sales Associate",1083254.98,15046,76.50
+"Store Chengdu",China,3,123,童淑英,"Sales Associate",1081950.75,14934,76.50
+"Store Chengdu",China,4,117,王柳,"Sales Associate",1079868.56,14799,77.59
+"Store Chengdu",China,5,116,李玲,"Sales Associate",1076286.55,14866,76.24
+"Store Chengdu",China,6,120,刘宁,"Sales Associate",1075671.06,14846,76.60
+"Store Chengdu",China,7,118,贾淑英,"Sales Associate",1071080.39,15122,75.63
+"Store Chengdu",China,8,121,刘阳,"Sales Associate",1061880.13,14764,76.17
+"Store Chengdu",China,9,119,查帅,"Sales Associate",1059801.18,14825,76.04
+"Store Guangzhou",China,1,95,李建国,"Sales Associate",2026794.26,28036,76.42
+"Store Guangzhou",China,2,96,李玉兰,"Sales Associate",2025750.71,28094,76.34
+"Store Guangzhou",China,3,98,郭海燕,"Sales Associate",2018820.72,27862,76.47
+"Store Guangzhou",China,4,97,郑琳,"Sales Associate",2017953.88,27870,76.67
+"Store Guangzhou",China,5,90,胡秀云,"Sales Associate",2013625.71,27795,76.49
+"Store Guangzhou",China,6,92,汤建华,"Sales Associate",2004454.29,27927,76.20
+"Store Guangzhou",China,7,91,周秀兰,"Sales Associate",2002343.98,27641,76.68
+"Store Guangzhou",China,8,94,杨凤英,"Sales Associate",1999598.56,27670,76.46
+"Store Guangzhou",China,9,93,夏艳,"Sales Associate",1996251.29,27747,76.02
+"Store Shanghai",China,1,72,黄想,"Sales Associate",2663491.41,37124,75.90
+"Store Shanghai",China,2,68,罗彬,"Sales Associate",2658477.64,37216,75.57
+"Store Shanghai",China,3,69,梁欣,"Sales Associate",2646995.92,36891,75.63
+"Store Shanghai",China,4,71,李淑英,"Sales Associate",2645505.91,37117,75.59
+"Store Shanghai",China,5,66,莫凤英,"Sales Associate",2638470.53,37000,75.52
+"Store Shanghai",China,6,70,蒋坤,"Sales Associate",2634332.94,37002,75.29
+"Store Shanghai",China,7,67,农健,"Sales Associate",2628450.30,36713,75.67
+"Store Shenzhen",China,1,105,许冬梅,"Sales Associate",1933819.63,26928,76.01
+"Store Shenzhen",China,2,106,胡婷,"Sales Associate",1918025.95,26744,76.03
+"Store Shenzhen",China,3,104,刘宁,"Sales Associate",1908004.25,26787,75.50
+"Store Shenzhen",China,4,110,岳金凤,"Sales Associate",1905344.17,26610,75.99
+"Store Shenzhen",China,5,109,詹淑华,"Sales Associate",1883942.88,26532,75.48
+"Store Shenzhen",China,6,108,林玉,"Sales Associate",1876483.27,26577,74.74
+"Store Shenzhen",China,7,107,易玉,"Sales Associate",1874388.07,26401,75.06
+"Store Shenzhen",China,8,103,陈淑英,"Sales Associate",1871633.90,26249,75.50
+"Store Lyon",France,1,266,"Patrick-Jacques Lemoine","Sales Associate",754803.51,11633,68.43
+"Store Lyon",France,2,264,"Guillaume Hebert","Sales Associate",752932.52,11597,68.66
+"Store Lyon",France,3,263,"Dominique Pichon","Sales Associate",746370.20,11669,67.52
+"Store Lyon",France,4,267,"Adrien-Robert Simon","Sales Associate",743856.33,11739,67.02
+"Store Lyon",France,5,268,"Luc Maillot","Sales Associate",743369.21,11720,67.04
+"Store Lyon",France,6,265,"René Robert","Sales Associate",738364.84,11593,67.04
+"Store Lyon",France,7,269,"Alexandre Paris de la Pages","Sales Associate",737457.99,11742,66.66
+"Store Marseille",France,1,256,"Isaac Boulanger de la Laine","Sales Associate",820750.48,12871,67.66
+"Store Marseille",France,2,253,"Laurence Traore","Sales Associate",818525.31,12771,68.09
+"Store Marseille",France,3,257,"Josette Carre","Sales Associate",811504.38,12633,68.08
+"Store Marseille",France,4,258,"Franck Marie","Sales Associate",808432.32,12606,67.77
+"Store Marseille",France,5,255,"Vincent Mary","Sales Associate",799544.95,12687,67.32
+"Store Marseille",France,6,254,"Julien Da Silva","Sales Associate",798440.66,12592,66.87
+"Store Nice",France,1,292,"Benjamin Dupuis","Sales Associate",574031.08,8909,68.51
+"Store Nice",France,2,289,"Hélène Marchand-Lelièvre","Sales Associate",572975.69,8950,67.39
+"Store Nice",France,3,286,"Christine Lopez-Bègue","Sales Associate",572490.34,8956,68.01
+"Store Nice",France,4,285,"Capucine Rousseau","Sales Associate",570707.62,8873,67.89
+"Store Nice",France,5,290,"Astrid Jourdan de Parent","Sales Associate",569575.08,8860,67.71
+"Store Nice",France,6,288,"Alice Lagarde","Sales Associate",568609.98,8966,67.21
+"Store Nice",France,7,287,"Maurice Leduc-Picard","Sales Associate",566361.08,8772,68.14
+"Store Nice",France,8,291,"Émile Schneider","Sales Associate",563131.63,8975,66.77
+"Store Paris",France,1,243,"David Sauvage","Sales Associate",1362413.68,21206,68.06
+"Store Paris",France,2,245,"Virginie Sanchez","Sales Associate",1361580.48,21304,67.55
+"Store Paris",France,3,248,"Bernard Bertrand","Sales Associate",1350955.55,21339,67.21
+"Store Paris",France,4,244,"Philippe Ferrand-Nguyen","Sales Associate",1350162.60,21115,67.95
+"Store Paris",France,5,247,"Matthieu Normand","Sales Associate",1345891.44,21220,67.60
+"Store Paris",France,6,246,"Robert Noël","Sales Associate",1332861.36,21233,66.63
+"Store Toulouse",France,1,275,"Alexandria Renaud","Sales Associate",749926.04,11721,67.53
+"Store Toulouse",France,2,276,"Claire Laurent-Benoit","Sales Associate",744440.45,11587,68.06
+"Store Toulouse",France,3,274,"Charles Bertin","Sales Associate",743327.03,11709,67.39
+"Store Toulouse",France,4,278,"Arthur Hamon","Sales Associate",741105.58,11873,66.23
+"Store Toulouse",France,5,279,"Éléonore Gilles de Adam","Sales Associate",736694.46,11580,67.39
+"Store Toulouse",France,6,280,"Robert Guilbert","Sales Associate",733818.64,11597,66.88
+"Store Toulouse",France,7,277,"Thibaut Lacombe du Guillaume","Sales Associate",724666.17,11536,66.65
+"Store Berlin",Germany,1,131,"Frieda Geisler","Sales Associate",1480556.87,23180,67.63
+"Store Berlin",Germany,2,130,"Univ.Prof. Ditmar Scheuermann B.Eng.","Sales Associate",1479055.51,23234,67.43
+"Store Berlin",Germany,3,133,"Hannes Biggen","Sales Associate",1474300.07,22861,68.29
+"Store Berlin",Germany,4,129,"Reingard Jacobi Jäckel","Sales Associate",1473621.30,23220,67.25
+"Store Berlin",Germany,5,135,"Isabelle Hauffer","Sales Associate",1471929.15,22956,67.89
+"Store Berlin",Germany,6,128,"Desiree Warmer-Wähner","Sales Associate",1466297.87,22907,67.77
+"Store Berlin",Germany,7,132,"Herr Hellmut Kraus","Sales Associate",1462190.84,22810,68.14
+"Store Berlin",Germany,8,134,"Meinhard Linke","Sales Associate",1446201.85,22788,67.38
+"Store Cologne",Germany,1,166,"Tatjana Rudolph","Sales Associate",770118.81,12049,67.20
+"Store Cologne",Germany,2,167,"Jenny Ritter","Sales Associate",767565.35,12117,66.97
+"Store Cologne",Germany,3,165,"Dipl.-Ing. Andree Lindau B.A.","Sales Associate",766920.26,12026,67.37
+"Store Cologne",Germany,4,170,"Ing. Eckehard Stahr","Sales Associate",766004.59,12064,67.30
+"Store Cologne",Germany,5,169,"Bärbel Reising B.A.","Sales Associate",764448.56,12065,66.94
+"Store Cologne",Germany,6,171,"Prof. Tilo Zirme B.A.","Sales Associate",751270.85,11942,66.72
+"Store Cologne",Germany,7,168,"Maya Mangold B.Sc.","Sales Associate",749713.65,11792,67.47
+"Store Frankfurt am Main",Germany,1,176,"Baptist Girschner","Sales Associate",379203.66,5887,67.90
+"Store Frankfurt am Main",Germany,2,180,"Dr. Friedrich-Wilhelm Linke MBA.","Sales Associate",372506.33,5659,69.36
+"Store Frankfurt am Main",Germany,3,184,"Helmut Paffrath","Sales Associate",370705.99,5759,67.50
+"Store Frankfurt am Main",Germany,4,181,"Rosl Budig","Sales Associate",369461.10,5735,68.23
+"Store Frankfurt am Main",Germany,5,183,"Jonas Rosemann","Sales Associate",364112.98,5755,66.90
+"Store Frankfurt am Main",Germany,6,182,"Miguel Junk","Sales Associate",362970.75,5727,67.24
+"Store Frankfurt am Main",Germany,7,179,"Albin Henck MBA.","Sales Associate",362763.92,5741,67.18
+"Store Frankfurt am Main",Germany,8,178,"Univ.Prof. Hans-Theo Möchlichen","Sales Associate",362201.51,5815,66.13
+"Store Frankfurt am Main",Germany,9,177,"Aloisia Schlosser B.A.","Sales Associate",360493.56,5810,65.72
+"Store Hamburg",Germany,1,147,"Pero Birnbaum B.A.","Sales Associate",788397.71,12468,67.02
+"Store Hamburg",Germany,2,145,"Elisa Junck B.Sc.","Sales Associate",785037.92,12330,67.16
+"Store Hamburg",Germany,3,143,"Harold Preiß","Sales Associate",782037.14,12325,66.99
+"Store Hamburg",Germany,4,144,"Heike Römer","Sales Associate",779134.57,12303,67.32
+"Store Hamburg",Germany,5,142,"Dagmar Dehmel-Kusch","Sales Associate",775263.70,12017,68.14
+"Store Hamburg",Germany,6,146,"Dr. Anita Seifert MBA.","Sales Associate",774286.98,12149,67.69
+"Store Hamburg",Germany,7,148,"Ellen Etzler","Sales Associate",773852.46,12083,67.81
+"Store Hamburg",Germany,8,141,"Wanda Stumpf","Sales Associate",772998.39,12104,67.72
+"Store Hamburg",Germany,9,140,"Dr. Diane Oestrovsky","Sales Associate",760636.43,12103,66.84
+"Store Munich",Germany,1,158,"Gülten Sauer B.Eng.","Sales Associate",626702.81,9775,67.88
+"Store Munich",Germany,2,160,"Kathleen Kobelt B.A.","Sales Associate",619628.92,9651,68.20
+"Store Munich",Germany,3,154,"Gunnar Kambs","Sales Associate",606782.17,9703,66.13
+"Store Munich",Germany,4,159,"Rosina Albers","Sales Associate",602917.87,9542,67.16
+"Store Munich",Germany,5,156,"Univ.Prof. Reinald Becker MBA.","Sales Associate",599718.22,9419,67.33
+"Store Munich",Germany,6,157,"Inka Etzold B.A.","Sales Associate",599685.33,9625,65.97
+"Store Munich",Germany,7,155,"Stjepan Adler B.Eng.","Sales Associate",599409.70,9576,66.61
+"Store Munich",Germany,8,153,"Valeri Gute","Sales Associate",595077.71,9405,67.10
+"Store Braga",Portugal,1,380,"Santiago Melo","Sales Associate",379901.13,5844,68.31
+"Store Braga",Portugal,2,376,"Kyara Lima","Sales Associate",364261.19,5735,67.23
+"Store Braga",Portugal,3,382,"Lourenço Nunes-Azevedo","Sales Associate",363693.34,5705,67.61
+"Store Braga",Portugal,4,379,"Vítor Henriques","Sales Associate",363663.51,5643,68.04
+"Store Braga",Portugal,5,378,"Bruno Santos","Sales Associate",362538.37,5713,67.48
+"Store Braga",Portugal,6,375,"Daniela do Pires","Sales Associate",360259.94,5673,67.49
+"Store Braga",Portugal,7,381,"Nelson Neto","Sales Associate",354795.23,5629,66.40
+"Store Braga",Portugal,8,377,"Eduarda Ribeiro","Sales Associate",352370.58,5716,65.43
+"Store Coimbra",Portugal,1,401,"Brian Rocha","Sales Associate",708798.63,10993,67.90
+"Store Coimbra",Portugal,2,400,"Henrique Amaral","Sales Associate",708344.59,11093,67.50
+"Store Coimbra",Portugal,3,404,"Violeta Gonçalves","Sales Associate",705369.11,11061,67.48
+"Store Coimbra",Portugal,4,402,"Matilde Campos","Sales Associate",704654.86,11135,67.02
+"Store Coimbra",Portugal,5,403,"Emanuel Marques","Sales Associate",703862.69,11017,67.92
+"Store Coimbra",Portugal,6,399,"Kévim Figueiredo","Sales Associate",699162.60,11042,67.17
+"Store Guimaraes",Portugal,1,392,"Letícia Antunes","Sales Associate",454101.37,6890,69.69
+"Store Guimaraes",Portugal,2,389,"Tiago Figueiredo","Sales Associate",444894.28,6934,68.00
+"Store Guimaraes",Portugal,3,391,"Guilherme Loureiro","Sales Associate",444510.37,7035,67.17
+"Store Guimaraes",Portugal,4,387,"Sofia Rocha-Rocha","Sales Associate",441293.93,6994,66.68
+"Store Guimaraes",Portugal,5,390,"Luciana Gonçalves","Sales Associate",434686.44,6908,66.77
+"Store Guimaraes",Portugal,6,393,"Leandro Jesus","Sales Associate",434472.14,6860,67.00
+"Store Guimaraes",Portugal,7,388,"Mário Ferreira","Sales Associate",434167.23,6816,67.69
+"Store Guimaraes",Portugal,8,394,"Valentim Domingues","Sales Associate",432516.50,6886,66.54
+"Store Lisboa",Portugal,1,357,"Jéssica Antunes-Ramos","Sales Associate",934509.32,14445,68.43
+"Store Lisboa",Portugal,2,354,"Isabela Cruz","Sales Associate",934137.80,14378,68.68
+"Store Lisboa",Portugal,3,360,"Soraia Miranda","Sales Associate",932714.37,14435,68.20
+"Store Lisboa",Portugal,4,352,"Vitória Amorim","Sales Associate",931573.89,14560,67.89
+"Store Lisboa",Portugal,5,353,"Érica Reis","Sales Associate",927359.29,14367,68.25
+"Store Lisboa",Portugal,6,359,"Diego Araújo","Sales Associate",925513.68,14506,67.76
+"Store Lisboa",Portugal,7,356,"Yasmin Pacheco-Rocha","Sales Associate",918705.83,14266,68.29
+"Store Lisboa",Portugal,8,358,"Vasco Costa","Sales Associate",904759.43,14211,67.62
+"Store Lisboa",Portugal,9,355,"Eduarda Assunção","Sales Associate",893875.95,14033,67.15
+"Store Porto",Portugal,1,370,"Diogo Morais","Sales Associate",1033538.28,15963,68.79
+"Store Porto",Portugal,2,369,"Fernando Vicente","Sales Associate",1028260.34,16117,67.50
+"Store Porto",Portugal,3,367,"Afonso Cunha","Sales Associate",1027135.98,16102,67.95
+"Store Porto",Portugal,4,366,"Jorge Morais","Sales Associate",1019758.78,15894,68.20
+"Store Porto",Portugal,5,368,"Joaquim Valente","Sales Associate",1011339.70,15805,67.92
+"Store Porto",Portugal,6,365,"Fabiana Leite-Lima","Sales Associate",1009076.62,15950,67.15
+"Store Barcelona",Spain,1,310,"Pablo Villalonga","Sales Associate",473858.91,7477,67.09
+"Store Barcelona",Spain,2,309,"Urbano Jover Aznar","Sales Associate",468891.61,7521,66.23
+"Store Barcelona",Spain,3,314,"Rolando Pagès Gargallo","Sales Associate",465395.32,7345,67.77
+"Store Barcelona",Spain,4,307,"Aurora del Mur","Sales Associate",464955.56,7316,67.74
+"Store Barcelona",Spain,5,313,"Jordán Carballo","Sales Associate",464885.02,7411,66.75
+"Store Barcelona",Spain,6,311,"Antonia Paola Molins Ropero","Sales Associate",464433.24,7478,65.92
+"Store Barcelona",Spain,7,308,"Augusto Montesinos Andrade","Sales Associate",464019.17,7373,66.77
+"Store Barcelona",Spain,8,312,"Horacio de Pinedo","Sales Associate",458581.62,7378,65.97
+"Store Madrid",Spain,1,301,"René Castell-Falcó","Sales Associate",1460002.70,22742,68.13
+"Store Madrid",Spain,2,298,"Danilo Vera Peiró","Sales Associate",1452937.67,22319,68.89
+"Store Madrid",Spain,3,299,"José Manuel Valera-Villaverde","Sales Associate",1450579.90,22409,68.63
+"Store Madrid",Spain,4,300,"Lourdes Cabañas","Sales Associate",1449408.93,22560,67.81
+"Store Madrid",Spain,5,302,"Dani de Alegria","Sales Associate",1446647.55,22571,67.90
+"Store Madrid",Spain,6,297,"Anunciación Arnau","Sales Associate",1427064.17,22447,67.51
+"Store Sevilla",Spain,1,332,"Kike Blasco Ramis","Sales Associate",594833.73,9148,69.09
+"Store Sevilla",Spain,2,331,"Armida Bou Ferrández","Sales Associate",587677.59,9061,68.53
+"Store Sevilla",Spain,3,334,"Primitivo Nogués Padilla","Sales Associate",582586.24,9011,68.35
+"Store Sevilla",Spain,4,335,"Eusebia Manuel Mancebo","Sales Associate",578541.06,8941,68.26
+"Store Sevilla",Spain,5,333,"Rafael Zurita Crespo","Sales Associate",578272.28,9000,68.12
+"Store Sevilla",Spain,6,330,"Felicia del Gomila","Sales Associate",571473.44,8887,67.98
+"Store Sevilla",Spain,7,329,"Felisa Gaya Díaz","Sales Associate",566949.20,9035,66.43
+"Store Valencia",Spain,1,320,"Renata Flores Bustos","Sales Associate",514540.05,8022,67.84
+"Store Valencia",Spain,2,323,"Itziar Aguilera Puente","Sales Associate",508710.73,7886,68.41
+"Store Valencia",Spain,3,319,"Felipe Amorós Sánchez","Sales Associate",508028.92,7920,68.30
+"Store Valencia",Spain,4,321,"Dionisio Yáñez","Sales Associate",503836.58,7934,67.72
+"Store Valencia",Spain,5,322,"Aitor Lledó-Álamo","Sales Associate",500739.00,7853,67.62
+"Store Valencia",Spain,6,324,"Emiliano Vázquez Moliner","Sales Associate",500280.81,7830,67.45
+"Store Zaragoza",Spain,1,347,"Artemio Roselló Calvet","Sales Associate",670691.01,10245,69.30
+"Store Zaragoza",Spain,2,345,"Claudio Lago","Sales Associate",659544.03,10251,68.09
+"Store Zaragoza",Spain,3,341,"Artemio Mate Ríos","Sales Associate",656032.50,10327,66.98
+"Store Zaragoza",Spain,4,344,"Laura Sánchez","Sales Associate",648953.54,10130,68.22
+"Store Zaragoza",Spain,5,340,"Tecla Jódar-Baquero","Sales Associate",645756.62,10147,67.17
+"Store Zaragoza",Spain,6,342,"Vinicio Barceló Marín","Sales Associate",644048.38,10199,66.65
+"Store Zaragoza",Spain,7,346,"Jose Luis Acevedo Fuertes","Sales Associate",639492.97,10079,67.61
+"Store Zaragoza",Spain,8,343,"Leonor Yuste Hoz","Sales Associate",639284.15,10025,67.58
+"Store Birmingham","United Kingdom",1,205,"Michael Valenzuela","Sales Associate",608992.70,11409,56.40
+"Store Birmingham","United Kingdom",2,201,"Adam Lopez","Sales Associate",607625.94,11432,56.32
+"Store Birmingham","United Kingdom",3,203,"Laura Baldwin","Sales Associate",603002.78,11452,55.75
+"Store Birmingham","United Kingdom",4,200,"Mary Lee","Sales Associate",602920.28,11473,55.85
+"Store Birmingham","United Kingdom",5,199,"Jonathan Ryan","Sales Associate",600101.11,11357,56.00
+"Store Birmingham","United Kingdom",6,204,"Karla Rasmussen","Sales Associate",599198.80,11386,55.85
+"Store Birmingham","United Kingdom",7,206,"Paul Kemp","Sales Associate",596960.45,11425,55.40
+"Store Birmingham","United Kingdom",8,202,"Laura Bradley","Sales Associate",581103.92,11232,54.92
+"Store Bristol","United Kingdom",1,233,"Michael Clayton","Sales Associate",804185.73,15009,56.50
+"Store Bristol","United Kingdom",2,236,"Briana Moss","Sales Associate",784790.92,14933,55.72
+"Store Bristol","United Kingdom",3,234,"Austin Baker","Sales Associate",781462.64,14700,55.97
+"Store Bristol","United Kingdom",4,235,"Alexander Baker MD","Sales Associate",774605.69,14861,55.16
+"Store Bristol","United Kingdom",5,238,"Angela Turner","Sales Associate",773421.72,14875,55.34
+"Store Bristol","United Kingdom",6,237,"Sergio Hoover","Sales Associate",770710.04,14671,55.80
+"Store Glasgow","United Kingdom",1,211,"Lisa Jimenez","Sales Associate",493291.33,9466,55.37
+"Store Glasgow","United Kingdom",2,214,"Christina Cisneros","Sales Associate",480807.43,9371,54.32
+"Store Glasgow","United Kingdom",3,215,"Sarah Moreno","Sales Associate",480193.18,9183,55.43
+"Store Glasgow","United Kingdom",4,213,"Jonathan Hill","Sales Associate",479965.63,9257,54.97
+"Store Glasgow","United Kingdom",5,216,"Jake Moore","Sales Associate",478488.20,9169,55.35
+"Store Glasgow","United Kingdom",6,212,"Allison Taylor","Sales Associate",470720.29,9190,54.09
+"Store Liverpool","United Kingdom",1,227,"Cheyenne Mann","Sales Associate",401400.23,7525,56.90
+"Store Liverpool","United Kingdom",2,223,"Bob Hoffman","Sales Associate",399728.98,7477,56.83
+"Store Liverpool","United Kingdom",3,222,"Michael Gardner","Sales Associate",398858.59,7497,56.45
+"Store Liverpool","United Kingdom",4,224,"Nicole Rice","Sales Associate",398163.12,7415,57.16
+"Store Liverpool","United Kingdom",5,226,"David Hartman","Sales Associate",396786.89,7441,56.46
+"Store Liverpool","United Kingdom",6,221,"Brenda Williams","Sales Associate",395494.34,7526,55.66
+"Store Liverpool","United Kingdom",7,225,"Maria Hunter","Sales Associate",394949.44,7468,55.59
+"Store Liverpool","United Kingdom",8,228,"Monica Moran","Sales Associate",386553.89,7320,55.77
+"Store London","United Kingdom",1,189,"Angela Chapman","Sales Associate",1106052.74,21230,54.84
+"Store London","United Kingdom",2,191,"Christina Mccarthy","Sales Associate",1101525.57,21624,53.82
+"Store London","United Kingdom",3,190,"Annette Morgan","Sales Associate",1096442.02,21272,54.87
+"Store London","United Kingdom",4,192,"Kristina Mitchell","Sales Associate",1088469.26,21283,53.97
+"Store London","United Kingdom",5,194,"Brent Oneill","Sales Associate",1082252.03,21214,54.18
+"Store London","United Kingdom",6,193,"Sylvia Austin","Sales Associate",1081228.50,21271,53.93
+"Store Chicago","United States",1,30,"Brittany Gonzalez","Sales Associate",1344314.87,20166,70.58
+"Store Chicago","United States",2,32,"Jennifer Johnson","Sales Associate",1337817.81,20304,70.19
+"Store Chicago","United States",3,35,"Christopher Willis","Sales Associate",1332704.20,20123,69.93
+"Store Chicago","United States",4,31,"Patrick Simmons","Sales Associate",1329229.69,20210,69.63
+"Store Chicago","United States",5,34,"Adam Long","Sales Associate",1321252.17,20130,69.42
+"Store Chicago","United States",6,29,"Cynthia Serrano","Sales Associate",1315279.12,20086,69.49
+"Store Chicago","United States",7,33,"Lynn Torres","Sales Associate",1314642.56,19976,69.58
+"Store Chicago","United States",8,36,"Zachary Leonard","Sales Associate",1313049.87,20104,69.26
+"Store Houston","United States",1,41,"Jonathan Cooley","Sales Associate",1564491.67,23565,70.01
+"Store Houston","United States",2,49,"Victoria Parker","Sales Associate",1564169.42,23726,69.51
+"Store Houston","United States",3,47,"Allen Fischer","Sales Associate",1563348.97,23427,70.61
+"Store Houston","United States",4,48,"Robert Price","Sales Associate",1554544.99,23430,70.30
+"Store Houston","United States",5,43,"Joshua Sharp","Sales Associate",1543455.20,23200,70.00
+"Store Houston","United States",6,46,"Denise Harmon","Sales Associate",1538890.20,23462,69.43
+"Store Houston","United States",7,45,"Jeremy Wolfe","Sales Associate",1537377.31,23310,70.10
+"Store Houston","United States",8,44,"Laura Whitehead","Sales Associate",1537210.23,23310,69.83
+"Store Houston","United States",9,42,"Christine Garner","Sales Associate",1519423.78,23153,69.78
+"Store Los Angeles","United States",1,23,"Kathleen Thomas","Sales Associate",2912171.93,43980,70.08
+"Store Los Angeles","United States",2,19,"Lance Schultz","Sales Associate",2900892.62,44006,69.95
+"Store Los Angeles","United States",3,18,"David Pitts","Sales Associate",2892281.24,44160,69.53
+"Store Los Angeles","United States",4,22,"Allison Young","Sales Associate",2888962.29,44185,69.36
+"Store Los Angeles","United States",5,21,"Heather Wilson","Sales Associate",2888016.82,44073,69.34
+"Store Los Angeles","United States",6,24,"Carl Walters","Sales Associate",2877589.40,43972,69.23
+"Store Los Angeles","United States",7,20,"Caroline Hall","Sales Associate",2858566.01,43783,69.18
+"Store New York","United States",1,11,"Regina Nelson","Sales Associate",2390749.99,35950,70.14
+"Store New York","United States",2,8,"Edward Hicks","Sales Associate",2389174.87,36298,69.69
+"Store New York","United States",3,7,"Melissa Wilson","Sales Associate",2366872.11,35877,69.75
+"Store New York","United States",4,13,"Nicole Murphy","Sales Associate",2362453.71,35861,69.74
+"Store New York","United States",5,12,"Kevin Dawson","Sales Associate",2357074.03,35893,70.01
+"Store New York","United States",6,9,"Shari Jordan","Sales Associate",2352651.27,35867,69.27
+"Store New York","United States",7,6,"Jeffery Carlson","Sales Associate",2338470.42,35951,69.20
+"Store New York","United States",8,5,"Ryan Gross","Sales Associate",2338421.32,35760,69.17
+"Store New York","United States",9,10,"Mrs. Melissa Caldwell DDS","Sales Associate",2332730.15,35452,69.56
+"Store Phoenix","United States",1,59,"Larry Gutierrez","Sales Associate",1148423.37,17345,69.99
+"Store Phoenix","United States",2,55,"Kayla Hernandez","Sales Associate",1140034.79,17240,70.09
+"Store Phoenix","United States",3,54,"Ronald Shannon","Sales Associate",1138177.85,17385,69.37
+"Store Phoenix","United States",4,60,"John Garza","Sales Associate",1132518.67,17279,69.02
+"Store Phoenix","United States",5,61,"Ruth Smith","Sales Associate",1129433.89,17216,69.39
+"Store Phoenix","United States",6,58,"Austin Bonilla","Sales Associate",1127062.17,17206,69.29
+"Store Phoenix","United States",7,57,"Kevin Stevens","Sales Associate",1126421.73,17143,69.34
+"Store Phoenix","United States",8,56,"Ariel Morse","Sales Associate",1125066.23,17226,69.35

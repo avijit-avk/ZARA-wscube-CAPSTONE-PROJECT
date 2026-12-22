@@ -1,0 +1,7 @@
+rfm_segment,customer_count,customer_share_pct,segment_net_sales_usd,net_sales_share_pct,avg_r_score,avg_f_score,avg_m_score
+Champions,249981,19.47,116874851.92,41.37,4.55,4.69,4.61
+Loyal,175575,13.68,51240343.04,18.14,3.51,4.34,3.71
+"Needs Attention",359696,28.02,46612264.89,16.50,3.04,2.16,2.40
+"At Risk",192112,14.97,43332463.71,15.34,1.69,3.59,3.34
+Lost,197793,15.41,15191199.72,5.38,1.00,1.39,1.72
+"Recent / Promising",108550,8.46,9253280.72,3.28,4.43,1.61,1.86

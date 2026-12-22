@@ -1,0 +1,15 @@
+country,payment_method,net_sales_usd,sale_invoices,pct_of_country_net_sales
+China,"Credit Card",60409679.09,841028,80.10
+China,Cash,15006078.03,208795,19.90
+France,"Credit Card",22342617.68,350741,80.05
+France,Cash,5567461.01,87393,19.95
+Germany,"Credit Card",25759425.44,404936,79.91
+Germany,Cash,6476757.94,101541,20.09
+Portugal,"Credit Card",20055470.09,313930,79.95
+Portugal,Cash,5029107.22,78424,20.05
+Spain,"Credit Card",19751993.33,308814,79.93
+Spain,Cash,4959940.87,77464,20.07
+"United Kingdom","Credit Card",17653774.12,338355,79.88
+"United Kingdom",Cash,4446680.26,85059,20.12
+"United States","Credit Card",60080559.19,913218,80.06
+"United States",Cash,14964859.75,227572,19.94

@@ -1,0 +1,69 @@
+campaign_id,campaign_name,category_scope,sub_category_scope,discount_rate,start_date,end_date,campaign_days,campaign_units,campaign_gross_sales_usd,campaign_gross_margin_pct,pre_period_units,pre_period_gross_sales_usd,pre_period_gross_margin_pct,sales_lift_vs_pre_pct,margin_pct_pts_change_vs_pre
+103,"40% discount during our New Year Winter Sale",Feminine,"Coats and Blazers",0.4000,2023-01-01,2023-01-10,10,8244,269456.91,27.44,0,0.00,NULL,NULL,NULL
+104,"40% discount during our New Year Winter Sale",Feminine,"Sweaters and Knitwear",0.4000,2023-01-01,2023-01-10,10,8237,168140.82,18.69,0,0.00,NULL,NULL,NULL
+105,"40% discount during our New Year Winter Sale",Masculine,"Coats and Blazers",0.4000,2023-01-01,2023-01-10,10,8076,260711.18,23.40,0,0.00,NULL,NULL,NULL
+106,"40% discount during our New Year Winter Sale",Masculine,"Sweaters and Sweatshirts",0.4000,2023-01-01,2023-01-10,10,8585,179835.24,22.42,0,0.00,NULL,NULL,NULL
+107,"40% discount during our New Year Winter Sale",Children,Coats,0.4000,2023-01-01,2023-01-10,10,6701,169188.12,19.51,0,0.00,NULL,NULL,NULL
+108,"40% discount during our New Year Winter Sale",Children,Sweaters,0.4000,2023-01-01,2023-01-10,10,6571,120404.85,23.98,0,0.00,NULL,NULL,NULL
+109,"35% discount during our Early Spring Collection Refresh",Feminine,"Dresses and Jumpsuits",0.3500,2023-03-15,2023-03-31,17,17441,750947.69,48.16,5414,346064.59,65.26,117.00,-17.10
+110,"35% discount during our Early Spring Collection Refresh",Feminine,"Shirts and Blouses",0.3500,2023-03-15,2023-03-31,17,17435,497625.85,48.23,5346,225615.29,65.54,120.56,-17.31
+111,"35% discount during our Early Spring Collection Refresh",Masculine,"T-shirts and Polos",0.3500,2023-03-15,2023-03-31,17,17594,448261.82,50.41,5428,205321.57,66.88,118.32,-16.47
+112,"35% discount during our Early Spring Collection Refresh",Masculine,Shirts,0.3500,2023-03-15,2023-03-31,17,17464,370750.53,52.97,5548,174588.40,68.09,112.36,-15.12
+113,"35% discount during our Early Spring Collection Refresh",Children,"Girl and Boy (1-5 years, 6-14 years)",0.3500,2023-03-15,2023-03-31,17,26020,840479.62,51.77,1750,83463.42,67.76,907.00,-15.99
+114,"25% discount during our Mid-Spring Refresh Sale",Feminine,"T-shirts and Tops",0.2500,2023-05-01,2023-05-15,15,10034,235447.01,55.50,4771,148944.46,66.97,58.08,-11.48
+115,"25% discount during our Mid-Spring Refresh Sale",Feminine,"Skirts and Shorts",0.2500,2023-05-01,2023-05-15,15,10090,251841.41,57.04,4560,152082.78,67.94,65.59,-10.90
+116,"25% discount during our Mid-Spring Refresh Sale",Feminine,"Dresses and Jumpsuits",0.2500,2023-05-01,2023-05-15,15,10174,507969.37,55.18,4676,312159.71,66.56,62.73,-11.38
+117,"25% discount during our Mid-Spring Refresh Sale",Masculine,"T-shirts and Polos",0.2500,2023-05-01,2023-05-15,15,12927,383615.42,57.21,4653,185143.82,68.07,107.20,-10.85
+118,"25% discount during our Mid-Spring Refresh Sale",Masculine,"Pants and Jeans",0.2500,2023-05-01,2023-05-15,15,13085,682533.36,55.22,4726,329586.70,66.60,107.09,-11.38
+119,"25% discount during our Mid-Spring Refresh Sale",Children,"Girl and Boy (1-5 years, 6-14 years)",0.2500,2023-05-01,2023-05-15,15,7287,270787.46,58.68,1609,81201.57,69.42,233.48,-10.74
+120,"25% discount during our Mid-Spring Refresh Sale",Children,Pajamas,0.2500,2023-05-01,2023-05-15,15,7313,181598.36,56.86,1573,51979.64,68.18,249.36,-11.32
+121,"25% discount during our Mid-Spring Refresh Sale",Children,Accessories,0.2500,2023-05-01,2023-05-15,15,7384,108777.50,58.37,1577,31371.12,69.23,246.74,-10.87
+122,"45% discount during our Fall Collection Launch",Feminine,"Dresses and Jumpsuits",0.4500,2023-09-01,2023-09-15,15,14946,528596.97,38.41,3196,191262.52,62.51,176.37,-24.10
+123,"45% discount during our Fall Collection Launch",Feminine,"Shirts and Blouses",0.4500,2023-09-01,2023-09-15,15,14949,361831.19,42.59,3249,128430.63,63.10,181.73,-20.50
+124,"45% discount during our Fall Collection Launch",Feminine,"Skirts and Shorts",0.4500,2023-09-01,2023-09-15,15,15143,268325.40,43.85,3135,93816.73,64.20,186.01,-20.35
+125,"45% discount during our Fall Collection Launch",Masculine,Shirts,0.4500,2023-09-01,2023-09-15,15,19538,344512.85,39.84,3208,95823.65,66.58,259.53,-26.74
+126,"45% discount during our Fall Collection Launch",Masculine,"Pants and Jeans",0.4500,2023-09-01,2023-09-15,15,19552,752058.11,38.62,3320,207810.86,62.65,261.90,-24.03
+127,"45% discount during our Fall Collection Launch",Children,"Girl and Boy (1-5 years, 6-14 years)",0.4500,2023-09-01,2023-09-15,15,15394,427547.38,41.41,1021,45916.84,65.78,831.13,-24.37
+128,"45% discount during our Fall Collection Launch",Children,Coats,0.4500,2023-09-01,2023-09-15,15,15106,501783.86,37.70,1013,54593.52,63.13,819.13,-25.44
+129,"20% discount during our Autumn Essentials Sale",Feminine,"Sweaters and Knitwear",0.2000,2023-10-01,2023-10-10,10,12926,516953.59,58.50,3979,197813.20,66.62,161.33,-8.12
+130,"20% discount during our Autumn Essentials Sale",Feminine,Sportswear,0.2000,2023-10-01,2023-10-10,10,12934,505627.01,60.04,3956,191536.04,67.98,163.99,-7.95
+131,"20% discount during our Autumn Essentials Sale",Masculine,"Sweaters and Sweatshirts",0.2000,2023-10-01,2023-10-10,10,12919,508043.95,61.70,3995,196215.39,69.09,158.92,-7.39
+132,"20% discount during our Autumn Essentials Sale",Masculine,Sportswear,0.2000,2023-10-01,2023-10-10,10,12757,499847.64,60.15,3946,193067.07,67.66,158.90,-7.50
+133,"20% discount during our Autumn Essentials Sale",Children,Sweaters,0.2000,2023-10-01,2023-10-10,10,10304,359917.21,58.82,1303,57205.03,67.53,529.17,-8.71
+134,"20% discount during our Autumn Essentials Sale",Children,Accessories,0.2000,2023-10-01,2023-10-10,10,10289,156166.28,60.27,1283,23711.96,67.64,558.60,-7.37
+135,"60% discount during our Black Friday Mega Sale",Store-Wide,"All Sub-Categories",0.6000,2023-11-27,2023-11-27,1,17364,375298.40,18.27,9491,506671.91,67.52,-25.93,-49.25
+136,"50% discount during our Holiday Season Sale",Store-Wide,"All Sub-Categories",0.5000,2023-12-20,2023-12-31,12,469660,12732503.00,35.07,142351,7753019.04,67.67,64.23,-32.60
+137,"40% discount during our New Year Winter Sale",Feminine,"Coats and Blazers",0.4000,2024-01-01,2024-01-10,10,7836,255053.12,23.67,20858,801873.90,35.11,-68.19,-11.44
+138,"40% discount during our New Year Winter Sale",Feminine,"Sweaters and Knitwear",0.4000,2024-01-01,2024-01-10,10,7842,163626.91,21.75,20507,508271.76,32.83,-67.81,-11.08
+139,"40% discount during our New Year Winter Sale",Masculine,"Coats and Blazers",0.4000,2024-01-01,2024-01-10,10,8173,274467.52,24.55,20597,820331.31,36.37,-66.54,-11.82
+140,"40% discount during our New Year Winter Sale",Masculine,"Sweaters and Sweatshirts",0.4000,2024-01-01,2024-01-10,10,8008,165939.06,27.81,20927,512223.44,39.56,-67.60,-11.76
+141,"40% discount during our New Year Winter Sale",Children,Coats,0.4000,2024-01-01,2024-01-10,10,6224,159278.44,19.19,6827,204806.71,31.39,-22.23,-12.20
+142,"40% discount during our New Year Winter Sale",Children,Sweaters,0.4000,2024-01-01,2024-01-10,10,6201,114154.93,22.56,6847,149440.55,33.83,-23.61,-11.27
+143,"35% discount during our Early Spring Collection Refresh",Feminine,"Dresses and Jumpsuits",0.3500,2024-03-15,2024-03-31,17,21707,935694.87,51.93,5604,361238.90,67.43,159.02,-15.50
+144,"35% discount during our Early Spring Collection Refresh",Feminine,"Shirts and Blouses",0.3500,2024-03-15,2024-03-31,17,21754,610036.18,52.37,5742,242465.58,67.49,151.60,-15.11
+145,"35% discount during our Early Spring Collection Refresh",Masculine,"T-shirts and Polos",0.3500,2024-03-15,2024-03-31,17,21911,574962.80,53.42,5823,230275.16,68.56,149.69,-15.14
+146,"35% discount during our Early Spring Collection Refresh",Masculine,Shirts,0.3500,2024-03-15,2024-03-31,17,21713,464332.03,52.48,5714,182104.18,68.19,154.98,-15.71
+147,"35% discount during our Early Spring Collection Refresh",Children,"Girl and Boy (1-5 years, 6-14 years)",0.3500,2024-03-15,2024-03-31,17,32386,1041541.75,47.97,1958,94538.80,65.28,1001.71,-17.31
+148,"25% discount during our Mid-Spring Refresh Sale",Feminine,"T-shirts and Tops",0.2500,2024-05-01,2024-05-15,15,10816,238456.58,55.98,5137,151172.56,67.17,57.74,-11.19
+149,"25% discount during our Mid-Spring Refresh Sale",Feminine,"Skirts and Shorts",0.2500,2024-05-01,2024-05-15,15,10883,266183.57,56.64,5136,166897.94,67.63,59.49,-10.99
+150,"25% discount during our Mid-Spring Refresh Sale",Feminine,"Dresses and Jumpsuits",0.2500,2024-05-01,2024-05-15,15,10908,542728.45,58.38,5130,342901.52,68.64,58.28,-10.27
+151,"25% discount during our Mid-Spring Refresh Sale",Masculine,"T-shirts and Polos",0.2500,2024-05-01,2024-05-15,15,14077,426687.46,59.35,5191,210269.04,69.88,102.92,-10.53
+152,"25% discount during our Mid-Spring Refresh Sale",Masculine,"Pants and Jeans",0.2500,2024-05-01,2024-05-15,15,14159,722248.68,58.08,5351,367856.70,69.07,96.34,-10.99
+153,"25% discount during our Mid-Spring Refresh Sale",Children,"Girl and Boy (1-5 years, 6-14 years)",0.2500,2024-05-01,2024-05-15,15,7954,293743.78,54.39,1761,88193.95,66.05,233.07,-11.66
+154,"25% discount during our Mid-Spring Refresh Sale",Children,Pajamas,0.2500,2024-05-01,2024-05-15,15,7919,201350.23,56.16,1735,59109.67,67.36,240.64,-11.20
+155,"25% discount during our Mid-Spring Refresh Sale",Children,Accessories,0.2500,2024-05-01,2024-05-15,15,7743,113976.92,61.27,1694,33169.71,70.08,243.62,-8.81
+156,"45% discount during our Fall Collection Launch",Feminine,"Dresses and Jumpsuits",0.4500,2024-09-01,2024-09-15,15,18015,645574.06,42.13,4152,249709.71,65.04,158.53,-22.90
+157,"45% discount during our Fall Collection Launch",Feminine,"Shirts and Blouses",0.4500,2024-09-01,2024-09-15,15,17738,437881.08,46.77,3939,152850.61,65.91,186.48,-19.14
+158,"45% discount during our Fall Collection Launch",Feminine,"Skirts and Shorts",0.4500,2024-09-01,2024-09-15,15,17970,332719.27,36.21,4106,121576.00,63.98,173.67,-27.77
+159,"45% discount during our Fall Collection Launch",Masculine,Shirts,0.4500,2024-09-01,2024-09-15,15,23888,430565.73,44.80,4212,126023.44,65.89,241.66,-21.09
+160,"45% discount during our Fall Collection Launch",Masculine,"Pants and Jeans",0.4500,2024-09-01,2024-09-15,15,23542,900744.21,46.13,4167,255125.90,65.76,253.06,-19.63
+161,"45% discount during our Fall Collection Launch",Children,"Girl and Boy (1-5 years, 6-14 years)",0.4500,2024-09-01,2024-09-15,15,18753,532375.34,42.13,1463,65607.38,62.28,711.46,-20.16
+162,"45% discount during our Fall Collection Launch",Children,Coats,0.4500,2024-09-01,2024-09-15,15,18714,610510.46,45.74,1335,73671.32,65.11,728.69,-19.37
+163,"20% discount during our Autumn Essentials Sale",Feminine,"Sweaters and Knitwear",0.2000,2024-10-01,2024-10-10,10,13311,548889.72,60.14,4632,233508.27,67.41,135.06,-7.27
+164,"20% discount during our Autumn Essentials Sale",Feminine,Sportswear,0.2000,2024-10-01,2024-10-10,10,13351,520485.04,61.78,4568,219550.91,68.88,137.07,-7.10
+165,"20% discount during our Autumn Essentials Sale",Masculine,"Sweaters and Sweatshirts",0.2000,2024-10-01,2024-10-10,10,13526,540177.76,59.74,4752,236134.18,67.46,128.76,-7.72
+166,"20% discount during our Autumn Essentials Sale",Masculine,Sportswear,0.2000,2024-10-01,2024-10-10,10,13307,548732.56,60.68,4676,239004.56,68.25,129.59,-7.57
+167,"20% discount during our Autumn Essentials Sale",Children,Sweaters,0.2000,2024-10-01,2024-10-10,10,10644,374534.64,60.12,1572,68628.59,67.33,445.74,-7.21
+168,"20% discount during our Autumn Essentials Sale",Children,Accessories,0.2000,2024-10-01,2024-10-10,10,10495,176015.67,59.75,1594,33122.21,67.99,431.41,-8.24
+169,"60% discount during our Black Friday Mega Sale",Store-Wide,"All Sub-Categories",0.6000,2024-11-27,2024-11-27,1,20934,460630.95,20.42,5468,299099.72,68.30,54.01,-47.88
+170,"50% discount during our Holiday Season Sale",Store-Wide,"All Sub-Categories",0.5000,2024-12-20,2024-12-31,12,519406,14301572.24,36.13,150499,8342016.12,68.22,71.44,-32.09
