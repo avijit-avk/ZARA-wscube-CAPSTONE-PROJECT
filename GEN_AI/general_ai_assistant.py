@@ -28,6 +28,7 @@ def resolve_dirs(override_dir: str = "") -> tuple[Path, Path, Path]:
         base = Path(override_dir.strip()).expanduser().resolve()
         sql_candidates = [base / "SQL_OUTPUTS", base / "sql_outputs"]
         graph_candidates = [
+            base / "Python" / "Figures",
             base / "Python Graphs",
             base / "python" / "figures",
             base / "PYTHON" / "figures",
