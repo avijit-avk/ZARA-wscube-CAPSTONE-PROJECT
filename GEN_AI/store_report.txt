@@ -1,0 +1,36 @@
+Zara Weekly Store Performance Report
+Report week: 2025-03-10
+Sales-drop threshold: -10%
+Return-rate threshold: 7%
+
+Country totals:
+- United States: $974,695.56
+- 中国: $664,878.81
+- Deutschland: $332,960.20
+- France: $323,710.67
+- Portugal: $252,259.53
+- España: $238,561.34
+- United Kingdom: $135,657.92
+
+Flagged stores: 19
+
+Ready-to-paste LLM prompt:
+- Store Houston (United States): sales change -15.5%; net sales $155,805.75
+- Store 北京 (中国): sales change -65.6%; net sales $69,860.90
+- Store 广州 (中国): sales change -26.8%; net sales $124,064.80
+- Store 重庆 (中国): sales change -45.4%, return rate 8.0%; net sales $59,130.52
+- Store Berlin (Deutschland): sales change -43.1%, return rate 7.7%; net sales $96,907.98
+- Store Hamburg (Deutschland): sales change -19.2%; net sales $66,458.53
+- Store London (United Kingdom): sales change -36.7%; net sales $47,588.84
+- Store Birmingham (United Kingdom): sales change -38.4%; net sales $25,961.40
+- Store Glasgow (United Kingdom): sales change -30.3%; net sales $23,044.16
+- Store Liverpool (United Kingdom): sales change -25.0%, return rate 8.7%; net sales $18,009.02
+- Store Bristol (United Kingdom): sales change -57.3%; net sales $21,054.49
+- Store Paris (France): sales change -23.6%; net sales $70,112.98
+- Store Nice (France): sales change -31.4%; net sales $43,622.83
+- Store Madrid (España): sales change -47.1%; net sales $58,649.09
+- Store Valencia (España): return rate 7.2%; net sales $49,447.22
+- Store Sevilla (España): sales change -60.3%; net sales $24,565.95
+- Store Zaragoza (España): sales change -16.5%; net sales $48,898.54
+- Store Porto (Portugal): sales change -55.9%; net sales $32,057.05
+- Store Guimarães (Portugal): return rate 8.7%; net sales $47,282.93
