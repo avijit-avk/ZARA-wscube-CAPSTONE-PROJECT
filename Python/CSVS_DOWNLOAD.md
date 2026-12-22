@@ -1,4 +1,4 @@
-# Python EDA Exports — Zara Global Retail Analytics (Part 3)
+# Python EDA Exports - Zara Global Retail Analytics (Part 3)
 
 Because `sales_clean.csv` (~763 MB) and `customer_summary.csv` (~119 MB) exceed GitHub's 100 MB file-size limit, they are excluded from this repository and hosted externally.
 
