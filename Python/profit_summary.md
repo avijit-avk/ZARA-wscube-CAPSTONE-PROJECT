@@ -14,11 +14,11 @@
 2. **High-Value Repeat Customer Core (RFM Champions & Loyal Segments)**
    - Out of `1,643,306` registered customers, `1,283,707` (`78.12%`) are active buyers. **Champions** contribute `$116.87M` in net sales (`41.37%` of total net sales), while **Loyal** customers contribute `$51.24M` (`18.14%`). Together, these segments anchor a substantial share of revenue, while `frequency_invoices` and `monetary_usd` show a strong positive correlation (`r = 0.81`).
 
-3. **Late-Afternoon & Evening Demand Surge (16:00–20:00 Window)**
-   - Active-hour net sales step from `~$14.9M–$15.0M/hr` (`08:00–15:00`) to `~$35.8M–$35.9M/hr` (`16:00–20:00`), with `hour == 0` (`-$16.70M` refund/batch bucket) excluded from operating-hour charts.
+3. **Late-Afternoon & Evening Demand Surge (16:00-20:00 Window)**
+   - Active-hour net sales step from `~$14.9M-$15.0M/hr` (`08:00-15:00`) to `~$35.8M-$35.9M/hr` (`16:00-20:00`), with `hour == 0` (`-$16.70M` refund/batch bucket) excluded from operating-hour charts.
 
 4. **Flagship Market Scale & Regional Return-Lag Advantage**
-   - Revenue is anchored by core global markets, notably the United States and China in refund/volume share, where return lags are shorter (`2.77–2.90` days) than European markets (`5.16–6.65` days), speeding inventory recirculation.
+   - Revenue is anchored by core global markets, notably the United States and China in refund/volume share, where return lags are shorter (`2.77-2.90` days) than European markets (`5.16-6.65` days), speeding inventory recirculation.
 
 5. **High-Impact Reactivation & Assortment Controls**
    - A `21.88%` never-bought customer pool-led by **Spain** (`42.1%` never-bought share)-and top refund-exposure sub-categories, such as Coats and Blazers, Pants and Jeans, and Suits and Blazers, offer immediate upside through targeted reactivation and sizing/QC controls.
