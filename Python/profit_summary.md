@@ -26,7 +26,7 @@
 | # | Statement | Verdict | Evidence & Caveat |
 |---|---|---|---|
 | 1 | Deeper discounts cut gross margin | **Holds (directional / monitor)** | Promotional tiers compress realized unit margin; pair catalog discount rates with `61.27%` spec margin and keep `discounts` disconnected in the model. |
-| 2 | Discounted items return more often than full-price items | **Doesn't Hold** | Full-price (`0.00`) accounts for `85.8%` of refund share and a `6.14%` weighted unit return rate vs. `3.81%–5.13%` across discounted tiers (`0.60` at `5.13%`). |
+| 2 | Discounted items return more often than full-price items | **Doesn't Hold** | Full-price (`0.00`) accounts for `85.77%` of refund share and a `6.14%` weighted unit return rate vs. `3.81%–5.13%` across discounted tiers (`0.60` at `5.13%`). |
 | 3 | Weekends ~2× weekday sales | **Holds** | Weekend average ($62.17M across Sat/Sun) is ~1.98× the Mon–Fri weekday average ($31.37M) in q10a_day_of_week.csv. |
 | 4 | Older customers spend more than younger ones | **Doesn't Hold** | Customer `age` shows negligible correlation with `monetary_usd` (`r = 0.05`), `frequency_invoices` (`r = 0.04`), and `recency_days` (`r = 0.02`). |
 | 5 | New-customer signups fell sharply in 2024 (accounting for Jan 2023 start) | **Holds (with baseline caveat)** | Cohort retention remains consistent (`2023-Q1` is an inflated dataset-start baseline), so interpret early-2023 acquisition spikes alongside the reporting window. |
@@ -36,5 +36,5 @@
 ## Governance & Reconciliation Caveats
 * **Refund Timing (`hour == 0`):** Retained in reconciliation totals (`-$16.70M`) and excluded from active-hour (`08:00–20:00`) bar charts.
 * **Day × Hour Heatmap:** Modeled outer-product index in `q10a_q10b_timing_patterns.png` unless a raw `q10ab_day_hour.csv` export is supplied.
-* **Staffing Offset (Q10E):** Verified uniform -3 offset across all 35 stores (stores.csv num_employees minus employees.csv total_staff) in q10e_staff_comparison.csv.
+* **Staffing Offset (Q10E):** Verified uniform -3 offset across all 35 stores (`stores.csv` num_employees minus `employees.csv` total_staff) in `q10e_staff_comparison.csv`.
 * **Zero-Return Buckets:** Format `NaN` `avg_days_to_return` cells as `N/A` and use volume-weighted ratios over unweighted averages.
