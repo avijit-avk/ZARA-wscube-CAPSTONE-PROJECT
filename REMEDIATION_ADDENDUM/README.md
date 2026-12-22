@@ -1,4 +1,4 @@
-# Zara Global Retail Analytics — Remediation Addendum
+# Zara Global Retail Analytics - Remediation Addendum
 
 This folder contains separate remediation files. Existing project files were not modified.
 
@@ -13,14 +13,14 @@ The local Capstone folder already contains the previously missing core artifacts
 
 ## Files added here
 
-- `SQL\08_corrected_queries.sql` — canonical duplicate handling, exact return matching, and true day-by-hour aggregation.
-- `PYTHON\store_report.py` — required weekly store alert automation using Pandas, NumPy, Matplotlib, and Python standard-library modules.
-- `PYTHON\run_store_report.ps1` — Windows launcher for the automation script.
-- `DATA_QUALITY\data_quality_audit.py` — complete column-level audit across all six source CSVs, including data type, null count, null percentage, and unique count.
-- `DATA_QUALITY\run_audit.ps1` — Windows launcher for the audit script.
-- `REPORTS\leadership_summary_addendum.md` — final leadership recommendations and governance caveats.
-- `AI\prompt_log_and_reflection_addendum.md` — prompt-log and human-verification checklist for Part 4.
-- `submission_gap_matrix.md` — final status of the objective against the local folder.
+- `SQL\08_corrected_queries.sql` - canonical duplicate handling, exact return matching, and true day-by-hour aggregation.
+- `PYTHON\store_report.py` - required weekly store alert automation using Pandas, NumPy, Matplotlib, and Python standard-library modules.
+- `PYTHON\run_store_report.ps1` - Windows launcher for the automation script.
+- `DATA_QUALITY\data_quality_audit.py` - complete column-level audit across all six source CSVs, including data type, null count, null percentage, and unique count.
+- `DATA_QUALITY\run_audit.ps1` - Windows launcher for the audit script.
+- `REPORTS\leadership_summary_addendum.md` - final leadership recommendations and governance caveats.
+- `AI\prompt_log_and_reflection_addendum.md` - prompt-log and human-verification checklist for Part 4.
+- `submission_gap_matrix.md` - final status of the objective against the local folder.
 
 ## Important execution note
 
