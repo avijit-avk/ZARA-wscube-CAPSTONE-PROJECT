@@ -1,4 +1,4 @@
-# Zara Global Retail Analytics — Part 4 AI Assistant Log & Guardrails
+# Zara Global Retail Analytics - Part 4 AI Assistant Log & Guardrails
 
 ## Scope & Governance
 - **Canonical Anchors:** Net Sales `$282.50M` | Gross Margin `61.27%` (Spec) | Active Buyers `1,283,707`
